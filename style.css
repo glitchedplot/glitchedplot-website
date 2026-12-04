@@ -264,6 +264,53 @@ section {
   display: none !important;
 }
 
+/* Episode pagination */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 28px 0;
+}
+
+.pagination[hidden] {
+  display: none !important;
+}
+
+.pagination .button {
+  background: #181022;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 44px;
+  padding: 10px 16px;
+}
+
+.pagination .button:hover {
+  background: #442368;
+}
+
+.pagination .button.primary {
+  background: #7932c7;
+  border-color: #a464e9;
+}
+
+.pagination .button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pagination .button:disabled:hover {
+  background: #181022;
+}
+
+.pagination .button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
 /* Social links */
 
 .social {
@@ -420,6 +467,15 @@ footer a {
 
   .episode-card .accent {
     font-size: 0.8rem;
+  }
+
+  .pagination {
+    gap: 6px;
+  }
+
+  .pagination .button {
+    padding: 8px 12px;
+    font-size: 13px;
   }
 }
 
